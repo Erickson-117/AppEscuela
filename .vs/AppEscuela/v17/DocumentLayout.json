@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Erick\\OneDrive\\Desktop\\ejercicios progra\\AppEscuela\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F421186-1C89-4235-81F8-BD1AB432CA8A}|AppEscuela\\AppEscuela.csproj|C:\\Users\\Erick\\OneDrive\\Desktop\\ejercicios progra\\AppEscuela\\appescuela\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F421186-1C89-4235-81F8-BD1AB432CA8A}|AppEscuela\\AppEscuela.csproj|solutionrelative:appescuela\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F421186-1C89-4235-81F8-BD1AB432CA8A}|AppEscuela\\AppEscuela.csproj|c:\\users\\erick\\onedrive\\desktop\\ejercicios progra\\appescuela\\appescuela\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F421186-1C89-4235-81F8-BD1AB432CA8A}|AppEscuela\\AppEscuela.csproj|solutionrelative:appescuela\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F421186-1C89-4235-81F8-BD1AB432CA8A}|AppEscuela\\AppEscuela.csproj|C:\\Users\\Erick\\OneDrive\\Desktop\\ejercicios progra\\AppEscuela\\appescuela\\listaenl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F421186-1C89-4235-81F8-BD1AB432CA8A}|AppEscuela\\AppEscuela.csproj|solutionrelative:appescuela\\listaenl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F421186-1C89-4235-81F8-BD1AB432CA8A}|AppEscuela\\AppEscuela.csproj|C:\\Users\\Erick\\OneDrive\\Desktop\\ejercicios progra\\AppEscuela\\appescuela\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F421186-1C89-4235-81F8-BD1AB432CA8A}|AppEscuela\\AppEscuela.csproj|solutionrelative:appescuela\\nodo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Erick\\OneDrive\\Desktop\\ejercicios progra\\AppEscuela\\AppEscuela\\Form1.cs",
+              "RelativeDocumentMoniker": "AppEscuela\\Form1.cs",
+              "ToolTip": "C:\\Users\\Erick\\OneDrive\\Desktop\\ejercicios progra\\AppEscuela\\AppEscuela\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "AppEscuela\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T03:34:51.346Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\OneDrive\\Desktop\\ejercicios progra\\AppEscuela\\AppEscuela\\Form1.cs",
+              "RelativeDocumentMoniker": "AppEscuela\\Form1.cs",
+              "ToolTip": "C:\\Users\\Erick\\OneDrive\\Desktop\\ejercicios progra\\AppEscuela\\AppEscuela\\Form1.cs",
+              "RelativeToolTip": "AppEscuela\\Form1.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAiwKgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T16:18:15.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ListaEnl.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\OneDrive\\Desktop\\ejercicios progra\\AppEscuela\\AppEscuela\\ListaEnl.cs",
+              "RelativeDocumentMoniker": "AppEscuela\\ListaEnl.cs",
+              "ToolTip": "C:\\Users\\Erick\\OneDrive\\Desktop\\ejercicios progra\\AppEscuela\\AppEscuela\\ListaEnl.cs",
+              "RelativeToolTip": "AppEscuela\\ListaEnl.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAhwGwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T05:01:15.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "nodo.cs",
+              "DocumentMoniker": "C:\\Users\\Erick\\OneDrive\\Desktop\\ejercicios progra\\AppEscuela\\AppEscuela\\nodo.cs",
+              "RelativeDocumentMoniker": "AppEscuela\\nodo.cs",
+              "ToolTip": "C:\\Users\\Erick\\OneDrive\\Desktop\\ejercicios progra\\AppEscuela\\AppEscuela\\nodo.cs",
+              "RelativeToolTip": "AppEscuela\\nodo.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwBEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T04:23:48.86Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

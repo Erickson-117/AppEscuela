@@ -1,0 +1,11 @@
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppEscuela\AppEscuela\obj\Debug\AppEscuela.csproj.AssemblyReference.cache
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppEscuela\AppEscuela\obj\Debug\AppEscuela.Form1.resources
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppEscuela\AppEscuela\obj\Debug\AppEscuela.Properties.Resources.resources
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppEscuela\AppEscuela\obj\Debug\AppEscuela.csproj.GenerateResource.cache
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppEscuela\AppEscuela\obj\Debug\AppEscuela.csproj.CoreCompileInputs.cache
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppEscuela\AppEscuela\bin\Debug\AppEscuela.exe.config
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppEscuela\AppEscuela\bin\Debug\AppEscuela.exe
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppEscuela\AppEscuela\bin\Debug\AppEscuela.pdb
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppEscuela\AppEscuela\obj\Debug\AppEscuela.exe
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppEscuela\AppEscuela\obj\Debug\AppEscuela.pdb
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\AppEscuela\AppEscuela\obj\Debug\AppEscuela.exe.config
